@@ -1,18 +1,29 @@
-/* ===== GENERAL ===== */
+/* ===== CSS CUSTOM PROPERTIES ===== */
+:root {}
+/* ===== BOX-SIXING RESET ===== */
 * {box-sizing: border-box;}
-a {color:#8b4513;}
-a:hover, a:focus-visible {color:#a0522d;}
-*:focus-visible {color: #a0522d;}
+/* ===== GLOBAL / BASE ===== */
 .body {background-color:#faebd7}
+/* ===== LINKS & FOCUS ===== */
+a {color:#8b4513;}
+a:link {}
+a:visited {}
+a:hover, a:focus-visible {color:#a0522d;}
+*:focus-visible {outline: 3px solid #a0522d; outline-offset: 2px;}
+/* ===== TYPOGRAPHY ===== */
 h1 {color:#556b2f; font-size: 2.5rem; text-align: center;}
 h2 {color:#008000; font-size: 1.8rem;}
 h3 {color: #008000; font-size: 1.3rem; font-style: italic;}
 p, ol, caption, form {color: #3A2418; font-size: 1rem; line-height: 1.6;}
+/* ===== LAYOUT ===== */
+.container {max-width: 1100px; margin: 0 auto; padding: 0 1.5rem;}
 /* ===== NAVIGATION ===== */
 nav ul {color:#8b4513; list-style: none; margin: 0; padding: 1rem; gap: 1rem; display: flex; flex-direction: row;}
 /* ===== HEADER ===== */
 header p {color: #3A2418; font-size: 1rem; line-height: 1.6; font-weight: bold;}
 /* ===== TABLES & FORMS ===== */
-#stops-table table {border: 2px solid #6B4423; border-radius: 8px; padding: 1.5rem;}
+table {border-collapse: collapse; width: 100%}
+caption {text-align: center; font-weight: bold; padding-bottom: 0.5rem;}
+th, td {border: 1px solid #6B4423; padding: 0.5rem 0.75; text-align: left;}
 #plan-form {border: 2px solid #6B4423; border-radius: 8px; padding: 1.5rem;}
 /* ===== SECTION NAME ===== */
