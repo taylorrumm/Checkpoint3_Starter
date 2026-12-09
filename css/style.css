@@ -1,10 +1,11 @@
 /* ===== GENERAL ===== */
 * {box-sizing: border-box;}
+a {color:#8b4513;}
 a:hover, a:focus-visible {color: #B56A2D;}
 *:focus-visible {color: #B56A2D;}
-
+.body {color:#faebd7}
 /* ===== NAVIGATION ===== */
-nav ul {color: #7A3B10; list-style: none; margin: 0; padding: 1rem; gap: 1rem; display: flex; flex-direction: column;}
+nav ul {color:#8b4513; list-style: none; margin: 0; padding: 1rem; gap: 1rem; display: flex; flex-direction: row;}
 /* ===== SECTION NAME ===== */
 
 /* ===== SECTION NAME ===== */
