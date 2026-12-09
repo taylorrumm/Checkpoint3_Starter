@@ -12,6 +12,7 @@ p {color: #3A2418; font-size: 1rem; line-height: 1.6;}
 nav ul {color:#8b4513; list-style: none; margin: 0; padding: 1rem; gap: 1rem; display: flex; flex-direction: row;}
 /* ===== HEADER ===== */
 header p {color: #3A2418; font-size: 1rem; line-height: 1.6; font-weight: bold;}
-/* ===== SECTION NAME ===== */
-
+/* ===== TABLES & FORMS ===== */
+#stops-table {border: 2px solid #6B4423; border-radius: 8px; padding: 1.5rem;}
+#plan-form {border: 2px solid #6B4423; border-radius: 8px; padding: 1.5rem;}
 /* ===== SECTION NAME ===== */
