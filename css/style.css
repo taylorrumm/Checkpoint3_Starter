@@ -1,7 +1,7 @@
 /* ===== BOX-SIXING RESET ===== */
 * {box-sizing: border-box;}
 /* ===== CSS CUSTOM PROPERTIES ===== */
-:root {--color-primary: #556b2f; --color-secondary: #008000; --color-text: #3A2418; --color-links: #8b4513; --color-focus: #a0522d; --color-borders: #6B4423; --color-bg: #faebd7; --font-heading: Kranky, Helvetica, serif; --font-body: Ranchers, Arial, sans-serif;}
+:root {--color-primary: #556b2f; --color-secondary: #027102; --color-text: #3A2418; --color-links: #8b4513; --color-focus: #a0522d; --color-borders: #6B4423; --color-bg: #faebd7; --font-heading: Kranky, Helvetica, serif; --font-body: Ranchers, Arial, sans-serif;}
 /* ===== GLOBAL / BASE ===== */
 .body {background-color:var(--color-bg); font-size: 1rem;}
 /* ===== SKIP NAVIGATION ===== */
