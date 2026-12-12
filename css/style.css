@@ -1,7 +1,7 @@
-/* ===== CSS CUSTOM PROPERTIES ===== */
-:root {--color-primary: #556b2f; --color-secondary: #008000; --color-text: #3A2418; --color-links: #8b4513; --color-focus: #a0522d; --color-borders: #6B4423; --color-bg: #faebd7;}
 /* ===== BOX-SIXING RESET ===== */
 * {box-sizing: border-box;}
+/* ===== CSS CUSTOM PROPERTIES ===== */
+:root {--color-primary: #556b2f; --color-secondary: #008000; --color-text: #3A2418; --color-links: #8b4513; --color-focus: #a0522d; --color-borders: #6B4423; --color-bg: #faebd7; --font-heading: Kranky, Helvetica, serif; --font-body: Ranchers, Arial, sans-serif;}
 /* ===== GLOBAL / BASE ===== */
 .body {background-color:var(--color-bg); font-size: 1rem;}
 /* ===== LINKS & FOCUS ===== */
@@ -11,11 +11,11 @@ a:visited {}
 a:hover, a:focus-visible {color:var(--color-focus);}
 *:focus-visible {outline: 3px solid var(--color-focus); outline-offset: 2px;}
 /* ===== TYPOGRAPHY ===== */
-h1 {color: var(--color-primary); font-size: 2.5rem; text-align: center;}
-h2 {color: var(--color-secondary); font-size: 1.8rem;}
-h3 {color: var(--color-secondary); font-size: 1.3rem; font-style: italic;}
-p, ol, caption, form {color: var(--color-text); font-size: 1rem; line-height: 1.6;}
-small {font-size: 0.875rem; color: var(--color-text);}
+h1 {color: var(--color-primary); font-size: 2.5rem; text-align: center; font-family: var(--font-heading);}
+h2 {color: var(--color-secondary); font-size: 1.8rem; font-family: var(--font-heading);}
+h3 {color: var(--color-secondary); font-size: 1.3rem; font-style: italic; font-family: var(--font-heading);}
+p, ol, caption, form {color: var(--color-text); font-size: 1rem; line-height: 1.6; font-family: var(--font-body);}
+small {font-size: 0.875rem; color: var(--color-text); font-family: var(--font-body);}
 /* ===== LAYOUT ===== */
 .container {max-width: 1100px; margin: 0 auto; padding: 0 1.5rem;}
 /* ===== NAVIGATION ===== */
