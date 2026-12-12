@@ -6,12 +6,11 @@
 .body {background-color:var(--color-bg); font-size: 1rem;}
 /* ===== SKIP NAVIGATION ===== */
 .skip-link {position: absolute; top: -100%; left: 0; z-index: 999; padding: 0.75rem 1.5rem; background-color: var(--color-bg); color: var(--color-links); text-decoration: none;}
-.skip-link:focus-visible {top: 0;}
+.skip-link:focus-visible {top: 0; outline-color: var(--color-focus);}
 /* ===== LINKS & FOCUS ===== */
-a {color:var(--color-links); outline-color: var(--color-focus);}
-a:link {}
-a:visited {}
+a {color:var(--color-links);}
 a:hover, a:focus-visible {color:var(--color-focus);}
+*:focus {outline:none;}
 *:focus-visible {outline: 3px solid var(--color-focus); outline-offset: 2px;}
 /* ===== TYPOGRAPHY ===== */
 h1 {color: var(--color-primary); font-size: 2.5rem; text-align: center; font-family: var(--font-heading);}
@@ -31,5 +30,5 @@ header p {color: var(--color-text); font-size: 1rem; line-height: 1.6; font-weig
 /* ===== TABLES & FORMS ===== */
 #stops-table table {border-collapse: collapse; width: 100%}
 #stops-table caption {text-align: center; font-weight: bold; padding-bottom: 0.5rem;}
-#stops-table th, td {border: 1px solid var(--color-borders); padding: 0.5rem 0.75; text-align: left;}
+#stops-table th, td {border: 1px solid var(--color-borders); padding: 0.5rem 0.75rem; text-align: left;}
 #plan-form {border: 2px solid var(--color-borders); border-radius: 8px; padding: 1.5rem;}
