@@ -4,6 +4,9 @@
 :root {--color-primary: #556b2f; --color-secondary: #008000; --color-text: #3A2418; --color-links: #8b4513; --color-focus: #a0522d; --color-borders: #6B4423; --color-bg: #faebd7; --font-heading: Kranky, Helvetica, serif; --font-body: Ranchers, Arial, sans-serif;}
 /* ===== GLOBAL / BASE ===== */
 .body {background-color:var(--color-bg); font-size: 1rem;}
+/* ===== SKIP NAVIGATION ===== */
+.skip-link {position absolute; top: -100%; left: 0; padding: 0.75rem 1.5rem; background-color: var(--color-bg); color: var(--color-links); text-decoration: none; z-index: 999;}
+.skip-link:focus-visible {top: 0;}
 /* ===== LINKS & FOCUS ===== */
 a {color:var(--color-links);}
 a:link {}
@@ -30,4 +33,3 @@ header p {color: var(--color-text); font-size: 1rem; line-height: 1.6; font-weig
 #stops-table caption {text-align: center; font-weight: bold; padding-bottom: 0.5rem;}
 #stops-table th, td {border: 1px solid var(--color-borders); padding: 0.5rem 0.75; text-align: left;}
 #plan-form {border: 2px solid var(--color-borders); border-radius: 8px; padding: 1.5rem;}
-/* ===== SECTION NAME ===== */
